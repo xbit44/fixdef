@@ -1,0 +1,8 @@
+FIXDEF v1.0 - DOS DORINFO repair tool
+Fixes one-word aliases in DORINFO1.DEF
+through DORINFO9.DEF. Inserts fallback
+last name "1" only when caller line 8 is
+missing or blank. Auto-detects the active
+drop file in the current directory. Useful
+with old BBS doors such as Yankee Trader.
+Source included. 16-bit DOS .COM. MIT.
